@@ -1,7 +1,7 @@
 Welcome to the Project1002 wiki!
 
 ## Introduction: 
-In this project, we created an app called **"HashTag Generator"** that generates a Hashtag for the given picture. This can be achieved by either selecting the picture from a local machine or retrieve an image from the Facebook account of the user using "GraphAPI Tool" and the selected picture will send to Google cloud vision API, Based on the object detected in the image by API, it will generate labels. Using those labels this app suggests '#' for the images. This can be shared on Facebook along with the generated Hashtag.
+In this project, we created an app called **"HashTag Generator"** that generates a Hashtag for the given picture. This can be achieved by either selecting the picture from a local machine or retrieve an image from the Facebook account of the user using "GraphAPI Tool" and the selected picture will send to Google cloud vision API, Based on the object, facial expressions, text detected in the image by API, it will generate labels. Using those labels this app suggests '#tags' for the images. This app also provides a feature to share the images along with Hashtags on Facebook
 
 ## Table of contents:
 1. Description
@@ -47,7 +47,7 @@ Here, Users can choose either from Desktop or from Facebook. In this example, I 
 
 <img width="726" alt="Image (72)" src="https://user-images.githubusercontent.com/71798208/100691962-b0ac4180-333e-11eb-85a3-e48541614cd5.png">
 
-After choosing the image when the user clicks the "Generate" button, the image will be sent to Google cloud vision API to generate Labels along with scores. Whichever labels return a score of more than 75%, those labels will be sent to Google Datastore along with Filename, ImageUrl.
+After choosing the image when the user clicks the "Generate" button, the image will be sent to Google cloud vision API to generate Labels along with scores. Whichever labels return a score of more than 75%, those labels will be sent to Google Datastore along with Filename and ImageUrl.
 
 
 
@@ -55,11 +55,11 @@ After choosing the image when the user clicks the "Generate" button, the image w
 ### Choose an Image from Facebook:
 
 
-## GAE issues and GAE Datastore:
+## **3. GAE issues and GAE Datastore:**
 
-## JAVA code Documentation:
+## **4. JAVA code Documentation:**
 
-## Code:
+## **5. Code:**
 
-## Youtube:
+## **6. Youtube:**
 
