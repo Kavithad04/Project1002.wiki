@@ -1,7 +1,7 @@
 Welcome to the Project1002 wiki!
 
 ## Introduction: 
-In this project, we created an app that generates a Hashtag for the given picture. This can be achieved by either selecting the picture from a local machine or extract an image from the Facebook account of the user and the selected picture will send to Google cloud vision API, Based on the object detected in the image by API
+In this project, we created an app called **"HashTag Generator"** that generates a Hashtag for the given picture. This can be achieved by either selecting the picture from a local machine or retrieve an image from the Facebook account of the user using "GraphAPI Tool" and the selected picture will send to Google cloud vision API, Based on the object detected in the image by API, it will generate labels. Using those labels this app suggests '#' for the images. This can be shared on Facebook along with the generated Hashtag.
 
 ## Table of contents:
 1. Description
@@ -18,28 +18,34 @@ In this project, we created an app that generates a Hashtag for the given pictur
 
 1.2 GitHub Commit History:
 
+<img width="768" alt="Image (66)" src="https://user-images.githubusercontent.com/71798208/100689499-71c7bd00-3339-11eb-968f-f97d2f719b9e.png">
 
-
+<img width="803" alt="Image (65)" src="https://user-images.githubusercontent.com/71798208/100689505-72f8ea00-3339-11eb-9d63-e12dd159fe76.png">
 
 
 1.3 Java Class:-
 
     1.3.1 CloudVision.Java
-    1.3.2 
-    1.3.3 
-    1.3.4
-    1.3.5
-    1.3.6
-
-
+    1.3.2 HelloAppEngine.Java
+    1.3.3 ObjectifyWebFilter.Java 
+    1.3.4 ObjectifyWebListener.Java
+    1.3.5 PhotoDetails.Java
+    1.3.6 PicInfo.Java
+    1.3.7 Upload
 
 1.4 JSP Files:-
 
     1.4.1 Home.jsp
     1.4.2 Labels.jsp
 
+##  **2. Demonstration of Application working:**
 
-Demonstration of Application working:
+Home Page:
+
+Upload an Image from Desktop:
+
+Choose an Image from Facebook:
+
 
 GAE issues and GAE Datastore:
 
