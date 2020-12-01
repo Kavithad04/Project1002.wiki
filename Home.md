@@ -26,12 +26,9 @@ In this project, we created an app called **"HashTag Generator"** that generates
 1.3 Java Class:-
 
     1.3.1 CloudVision.Java
-    1.3.2 HelloAppEngine.Java
+    1.3.2 Upload.Java
     1.3.3 ObjectifyWebFilter.Java 
     1.3.4 ObjectifyWebListener.Java
-    1.3.5 PhotoDetails.Java
-    1.3.6 PicInfo.Java
-    1.3.7 Upload
 
 1.4 JSP Files:-
 
@@ -40,18 +37,29 @@ In this project, we created an app called **"HashTag Generator"** that generates
 
 ##  **2. Demonstration of Application working:**
 
-Home Page:
+### Home Page of the Application:
 
-Upload an Image from Desktop:
+<img width="763" alt="Image (70)" src="https://user-images.githubusercontent.com/71798208/100691952-ac802400-333e-11eb-85d3-899bd575faf7.png">
 
-Choose an Image from Facebook:
+### Upload an Image from Desktop:
+
+Here, Users can choose either from Desktop or from Facebook. In this example, I chose from desktop
+
+<img width="726" alt="Image (72)" src="https://user-images.githubusercontent.com/71798208/100691962-b0ac4180-333e-11eb-85a3-e48541614cd5.png">
+
+After choosing the image when the user clicks the "Generate" button, the image will be sent to Google cloud vision API to generate Labels along with scores. Whichever labels return a score of more than 75%, those labels will be sent to Google Datastore along with Filename, ImageUrl.
 
 
-GAE issues and GAE Datastore:
 
-JAVA code Documentation
 
-Code:
+### Choose an Image from Facebook:
 
-Youtube:
+
+## GAE issues and GAE Datastore:
+
+## JAVA code Documentation:
+
+## Code:
+
+## Youtube:
 
