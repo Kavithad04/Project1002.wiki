@@ -18,7 +18,7 @@ In this project, we created an app called **"HashTag Generator"** that generates
 
 1.2 GitHub Commit History:
 
-<img width="768" alt="Image (66)" src="https://user-images.githubusercontent.com/71798208/100689499-71c7bd00-3339-11eb-968f-f97d2f719b9e.png">
+<img width="702" alt="Image (68)" src="https://user-images.githubusercontent.com/71798208/100691699-18ae5800-333e-11eb-8698-0470fb67162c.png">
 
 <img width="803" alt="Image (65)" src="https://user-images.githubusercontent.com/71798208/100689505-72f8ea00-3339-11eb-9d63-e12dd159fe76.png">
 
