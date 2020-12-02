@@ -43,11 +43,9 @@ In this project, we created an app called **"HashTag Generator"** that generates
 
 ### 2.2 Upload an Image from Desktop:
 
-Here, Users can choose either from Desktop or from Facebook. In this example, I chose from desktop
+Here, Users can choose either from Desktop or from Facebook. In this example, I chose an image "Friends.jpg" from desktop
 
 <img width="726" alt="Image (72)" src="https://user-images.githubusercontent.com/71798208/100691962-b0ac4180-333e-11eb-85a3-e48541614cd5.png">
-
-### 2.3 Datastore has a "Friends.jpg" Image ID:
 
 After choosing the image when the user clicks the "Generate" button, the image will be sent to Google cloud vision API to generate Labels along with scores. Whichever labels return a score of more than 75%, those labels will be sent to Google Datastore along with ImageID and ImageUrl.
 
