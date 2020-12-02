@@ -13,7 +13,7 @@ In this project, we created an app called **"HashTag Generator"** that generates
 
 ## **1. Description:**
 
-1.1 GitHub Repository:
+1.1 Path to Code repository:
     [Github Code Repository:](https://github.com/Kavithad04/Project1002)
 
 1.2 GitHub Commit History:
@@ -60,6 +60,8 @@ After choosing the image when the user clicks the "Generate" button, the image w
 ## **4. JAVA code Documentation:**
 
 ## **5. Code:**
+
+[Github Code repository path:](https://github.com/Kavithad04/Project1002)
 
 ## **6. Youtube:**
 
