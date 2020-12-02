@@ -25,15 +25,15 @@ In this project, we created an app called **"HashTag Generator"** that generates
 
 1.3 Java Class:-
 
-    1.3.1 CloudVision.Java
+    1.3.1 CloudVision.Java - This class sends retrieved Facebook image to Cloud vision API and output will save on Google Datastore
     1.3.2 Upload.Java
     1.3.3 ObjectifyWebFilter.Java 
     1.3.4 ObjectifyWebListener.Java
 
 1.4 JSP Files:-
 
-    1.4.1 Home.jsp
-    1.4.2 Labels.jsp
+    1.4.1 Home.jsp - Retrive an image from Facebook
+    1.4.2 Labels.jsp - 
 
 ##  **2. Demonstration of Application working:**
 
@@ -51,8 +51,9 @@ Here, Users can choose either from Desktop or from Facebook. In this example, I 
 
 After choosing the image when the user clicks the "Generate" button, the image will be sent to Google cloud vision API to generate Labels along with scores. Whichever labels return a score of more than 75%, those labels will be sent to Google Datastore along with ImageID and ImageUrl.
 
-
 <img width="900" alt="Image (78)" src="https://user-images.githubusercontent.com/71798208/100820837-fa129480-3403-11eb-9fca-22aa0f98b10d.png">
+
+<img width="601" alt="Image (80)" src="https://user-images.githubusercontent.com/71798208/100821287-e74c8f80-3404-11eb-84ea-efa01c44316a.png">
 
 ### Choose an Image from Facebook:
 
