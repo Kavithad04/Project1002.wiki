@@ -197,6 +197,8 @@ We have created three Entity just for our verification and the one we used for o
 
 
 
+<img width="800" alt="Image - 2020-12-03T100235 115" src="https://user-images.githubusercontent.com/71798208/101069495-f0497800-354e-11eb-9016-226715dfed92.png">
+
 
 
 <img width="800" alt="Image - 2020-12-03T094157 435" src="https://user-images.githubusercontent.com/71798208/101066977-d22e4880-354b-11eb-93b6-6c4aa2111dc5.png">
