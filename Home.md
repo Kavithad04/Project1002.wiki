@@ -118,7 +118,8 @@ In this project, we did not face any issue with the Google App Engine and Google
     has a score above 75% to the Entity "User_images" in the datastore 
  
     3.2.2 Retrieving the Data: To retrieve the stored data, we run a query that pulls the specific row from 
-    the "User_images" whose image_ID equals the one provided in the query and sends the response back to the browser.
+    the "User_images" whose image_ID equals the one provided in the query and sends the response back 
+    to the browser.
 
 **And the Query we used is**   
 
