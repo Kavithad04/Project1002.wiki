@@ -1,7 +1,7 @@
 Welcome to the Project1002 wiki!
 
 ## Introduction: 
-In this project, we created an app called **"HashTag Generator"** that generates a Hashtag for the given picture. This can be achieved by either selecting the picture from a local machine or retrieve an image from the Facebook account of the user using "GraphAPI Tool" and the selected picture will send to Google cloud vision API, Based on the object, facial expressions, text detected in the image by API, it will generate labels. Using those labels this app suggests '#tags' for the images. This app also provides a feature to share the images along with provided Hashtags on Facebook
+In this project, we created an app called **"HashTag Generator"** that generates a Hashtag for the given picture. This can be achieved by either selecting the picture from a local machine or retrieve an image from the Facebook account of the user using "GraphAPI Tool" and the selected picture will send to Google cloud vision API, Based on the object, facial expressions, text detected in the image by API, it will generate labels. Using those labels this app suggests '#' tags for the images. Also, this app provides a feature to share the images along with provided Hashtags on Facebook
 
 ## Table of contents:
 1. Description
@@ -15,6 +15,7 @@ In this project, we created an app called **"HashTag Generator"** that generates
 
 1.1 Path to Code repository:
     [Github Code Repository:](https://github.com/Kavithad04/Project1002)
+1.2 
 
 1.2 GitHub Commit History:
 
@@ -24,13 +25,13 @@ In this project, we created an app called **"HashTag Generator"** that generates
 
 1.3 Java Class:-
 
-    1.3.1 CloudVision.Java - This class sends retrieved Facebook image to Cloud vision API and output will save on Google Datastore
-    1.3.2 Upload.Java - This class sends images uploaded from desktop to Cloud vision API and output will save on Google Datastore and 
+    1.3.1 CloudVision.Java - This class sends retrieved Facebook images to Cloud vision API and output will be saved on Google Datastore with few conditions and the same will be retrieved and displayed on the resulting page.
+    1.3.2 Upload.Java - This class sends images uploaded from desktop to Cloud vision API and output will save on Google Datastore and the same will be retrieved and displayed on the resulting page.
 
 1.4 JSP Files:-
 
-    1.4.1 Home.jsp - Retrive an image from Facebook
-    1.4.2 Labels.jsp - 
+    1.4.1 Home.jsp - Retrive an image from Facebook and upload 
+    1.4.2 Labels.jsp - share an image to Facebook account
 
 ##  **2. Demonstration of Application working:**
 
@@ -53,11 +54,13 @@ After choosing the image when the user clicks the "Generate" button, the image w
 
 ## **3. GAE issues and GAE Datastore:**
 
+In this project, we did not face any issue with the Google App Engine and Google Datastore 
+
 Issues faced in this project:
 
-1. Cannot share multiple hashtags on Facebook along with an image because of a new policy by Facebook, If the user wants an image to include a hashtag, then the user has to type it in by him-/herself.
+1. Cannot share multiple hashtags on Facebook along with an image because of a new policy by Facebook, If the user wants an image to include a hashtag, then the user has to type by themselves.
 
-2. Instagram 
+2. Instagram - In the Project proposal it has been mentioned that we also share an image with hashtags on Instagram too but Instagram APIs are available only for Business accounts not for  Personal Facebook profiles. 
 
 ## **4. JAVA code Documentation:**
 
