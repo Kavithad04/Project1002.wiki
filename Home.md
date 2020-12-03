@@ -25,8 +25,9 @@ In this project, we created an app called **"HashTag Generator"** that generates
 
 1.3 Java Class:-
 
-    1.3.1 CloudVision.Java - This class sends retrieved Facebook images to Cloud vision API and output will be saved on Google Datastore with few conditions and the same will be retrieved and displayed on the resulting page.
-    1.3.2 Upload.Java - This class sends images uploaded from desktop to Cloud vision API and output will save on Google Datastore and the same will be retrieved and displayed on the resulting page.
+1.3.1 CloudVision.Java - This class sends retrieved Facebook images to Cloud vision API and output will be saved on Google Datastore with few conditions and the same will be retrieved and displayed on the resulting page.
+
+1.3.2 Upload.Java - This class sends images uploaded from desktop to Cloud vision API and output will save on Google Datastore and the same will be retrieved and displayed on the resulting page.
 
 1.4 JSP Files:-
 
