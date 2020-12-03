@@ -65,13 +65,14 @@ After choosing the image when the user clicks the "Generate" button, the image w
 
 ### 2.3 Upload an Image from Desktop:
 
-    2.3.1 Here, Users can choose either from Desktop or from Facebook. In this example, I chose an image "kids-Hoola-hooping" from desktop
+    2.3.1 Here, Users can choose either from Desktop or from Facebook. In this example, I chose an image 
+    "kids-Hoola-hooping" from desktop
 
 
 <img width="500" alt="Image - 2020-12-02T231326 619" src="https://user-images.githubusercontent.com/71798208/100976213-0ece5580-34f4-11eb-912c-a33aff5cfbb2.png">
 
-    2.3.2 Google Cloud vision API process the image and generates labels, and labels that have got more than 75% will be sent to Google. 
-          Datastore with a prefix '#'
+    2.3.2 Google Cloud vision API process the image and generates labels, and labels that have got more than 
+    75% will be sent to Google Datastore with a prefix '#'
 
 <img width="777" alt="Image - 2020-12-02T221710 209" src="https://user-images.githubusercontent.com/71798208/100972300-6d440580-34ed-11eb-893f-fba98405becd.png">
 
