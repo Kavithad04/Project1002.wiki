@@ -43,11 +43,14 @@ HashTag Generator: [Application URL](https://eco-cyclist-293107.uc.r.appspot.com
 
     1.5.1 Home.JSP -
         1) Provides an interface to select images either from Facebook or upload from the local file system.
-        2) If the user selects an image from Facebook, then pass the selected image will be sent to the servlet for processing.                                                  
-        3) Upload the file from the local file system to the blobstore and invoke the "Upload" servlet for processing. 
+        2) If the user selects an image from Facebook, then pass the selected image will be sent to the 
+        servlet for processing.                                                  
+        3) Upload the file from the local file system to the blobstore and invoke the "Upload" servlet 
+        for processing. 
 
     1.5.2 Labels.JSP - share an image to Facebook account -
-        1) Display the response from the servlet containing the image and the corresponding labels from CloudVision.
+        1) Display the response from the servlet containing the image and the corresponding labels 
+        from CloudVision.
         2) Provide an option to share the image along with the labels converted as hashtags to Facebook.
 
 ##  **2. Demonstration of Application working:**
