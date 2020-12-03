@@ -244,7 +244,7 @@ Java Doc: [Click here ](http://csweb01.csueastbay.edu/~sk9653/fb_project/)
 ## **6. Youtube:**
 [Youtube demonstration](https://www.youtube.com/watch?v=czw6c6dd068)
 
-**## 7. Analytics Report **
+## 7. Analytics Report
 
 
 
