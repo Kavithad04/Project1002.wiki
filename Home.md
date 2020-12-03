@@ -110,7 +110,8 @@ In this project, we did not face any issue with the Google App Engine and Google
     user wants an image to include a hashtag, then the user has to type by themselves.
 
     3.1.2 Instagram - In the Project proposal it has been mentioned that we also share an image with hashtags 
-    on Instagram too but Instagram APIs are available only for Business accounts not for  Personal Facebook profiles. 
+    on Instagram too but Instagram APIs are available only for Business accounts not for  Personal Facebook 
+    profiles. 
 
 ### 3.2 Google DataStore:
 
