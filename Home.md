@@ -53,7 +53,15 @@ After choosing the image when the user clicks the "Generate" button, the image w
 
 ## **3. GAE issues and GAE Datastore:**
 
+Issues faced in this project:
+
+1. Cannot share multiple hashtags on Facebook along with an image because of a new policy by Facebook, If the user wants an image to include a hashtag, then the user has to type it in by him-/herself.
+
+2. Instagram 
+
 ## **4. JAVA code Documentation:**
+
+
 
 ## **5. Code:**
 
