@@ -73,7 +73,12 @@ HashTag Generator: [Application URL](https://eco-cyclist-293107.uc.r.appspot.com
    
 <img width="800" alt="Image - 2020-12-03T002506 172" src="https://user-images.githubusercontent.com/71798208/100983457-332f2f80-34fe-11eb-9637-49b88ddf424b.png">
 
+
+<img width="800" alt="Image - 2020-12-03T003520 141" src="https://user-images.githubusercontent.com/71798208/100984410-8fdf1a00-34ff-11eb-9f3a-a54adc252880.png">
+
    2.2.4 After choosing the image when the user clicks the "Generate" button, the image will be sent to Google cloud vision API to generate Labels along with scores. Whichever labels return a score of more than 75% will be sent to Google Datastore along with ImageID and ImageUrl.
+
+
 
 ### 2.3 Upload an Image from Desktop:
 
