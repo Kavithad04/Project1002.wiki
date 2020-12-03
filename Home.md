@@ -90,8 +90,7 @@ HashTag Generator: [Application URL](https://eco-cyclist-293107.uc.r.appspot.com
     Share the image on Facebook with the generated hashtags by clicking "Share on Facebook" and the same image can 
     be seen on User's Timeline
 
-![Image - 2020-12-03T005806 675](https://user-images.githubusercontent.com/71798208/100986994-c36f7380-3502-11eb-959b-89d64fb524be.png)
-
+<img width="800" alt="Image - 2020-12-03T010109 592" src="https://user-images.githubusercontent.com/71798208/100987192-0b8e9600-3503-11eb-9e9c-2d0824a55e54.png">
 
 
 <img width="800" alt="Image - 2020-12-03T004653 242" src="https://user-images.githubusercontent.com/71798208/100985700-1ea06680-3501-11eb-9869-b6296026c4c5.png">
