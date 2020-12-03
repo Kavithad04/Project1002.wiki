@@ -189,6 +189,8 @@ In this project, we did not face any issue with the Google App Engine and Google
 
 ### 3.3 Datastore Dashboard:
 
+<img width="800" alt="Image - 2020-12-03T094157 435" src="https://user-images.githubusercontent.com/71798208/101066977-d22e4880-354b-11eb-93b6-6c4aa2111dc5.png">
+
 
 ### 3.4 Entity and the properties
 
