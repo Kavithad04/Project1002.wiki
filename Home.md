@@ -69,7 +69,9 @@ HashTag Generator: [Application URL](https://eco-cyclist-293107.uc.r.appspot.com
 
 <img width="800" alt="Image - 2020-12-03T002518 488" src="https://user-images.githubusercontent.com/71798208/100983440-2d394e80-34fe-11eb-9a33-0c466e09108c.png">
    
-   2.2.3 Click on the "Continue as 'Your Username'" button, it will redirect to the next page. In that page, user can see all the images what they are having in their account. Also, the user can choose an image to generate hashtags by clicking on the image
+    2.2.3 Click on the "Continue as 'Your Username'" button, it will redirect to the next page. In that page, 
+    user can see all the images what they are having in their account. Also, the user can choose an image to 
+    generate hashtags by clicking on the image
    
 <img width="800" alt="Image - 2020-12-03T002506 172" src="https://user-images.githubusercontent.com/71798208/100983457-332f2f80-34fe-11eb-9637-49b88ddf424b.png">
 
