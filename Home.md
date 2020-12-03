@@ -123,6 +123,10 @@ HashTag Generator: [Application URL](https://eco-cyclist-293107.uc.r.appspot.com
 
 <img width="800" alt="Image - 2020-12-03T004646 239" src="https://user-images.githubusercontent.com/71798208/100985676-1b0cdf80-3501-11eb-8bf3-ea62f5fb6b13.png">
 
+   2.2.11 Another example of sending the Facebook images done by another teammate:
+
+
+
 
 ### 2.3 Upload an Image from Desktop:
 
@@ -192,14 +196,16 @@ In this project, we did not face any issue with the Google App Engine and Google
 
 We have created three Entity just for our verification and the one we used for our project is "User_Images"
 
+    3.3.1 "User_Images" Entity
 
+<img width="897" alt="Image - 2020-12-03T100621 569" src="https://user-images.githubusercontent.com/71798208/101069710-369ed700-354f-11eb-9342-5a17c7f1207b.png">
 
-
+    3.3.2 "User_photo" Entity
 
 
 <img width="800" alt="Image - 2020-12-03T100235 115" src="https://user-images.githubusercontent.com/71798208/101069495-f0497800-354e-11eb-9016-226715dfed92.png">
 
-
+    3.3.3 "User_Photos" Entity
 
 <img width="800" alt="Image - 2020-12-03T094157 435" src="https://user-images.githubusercontent.com/71798208/101066977-d22e4880-354b-11eb-93b6-6c4aa2111dc5.png">
 
