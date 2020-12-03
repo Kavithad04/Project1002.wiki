@@ -76,9 +76,9 @@ HashTag Generator: [Application URL](https://eco-cyclist-293107.uc.r.appspot.com
 
 <img width="800" alt="Image - 2020-12-03T003520 141" src="https://user-images.githubusercontent.com/71798208/100984410-8fdf1a00-34ff-11eb-9f3a-a54adc252880.png">
 
-   2.2.4 After choosing the image when the user clicks the "Generate" button, the image will be sent to 
-   Google Cloud vision API to generate Labels along with scores. Whichever labels return a score of more than 
-   75% will be sent to Google Datastore along with ImageID and ImageUrl.
+    2.2.4 After choosing the image when the user clicks the "Generate" button, the image will be sent to 
+    Google Cloud vision API to generate Labels along with scores. Whichever labels return a score of more than 
+    75% will be sent to Google Datastore along with ImageID and ImageUrl.
 
 <img width="800" alt="Image - 2020-12-03T004246 700" src="https://user-images.githubusercontent.com/71798208/100985182-83a78c80-3500-11eb-9de5-c1f90ef7cb9a.png">
 
@@ -87,7 +87,15 @@ HashTag Generator: [Application URL](https://eco-cyclist-293107.uc.r.appspot.com
 
 
     2.2.5 Retrieve the same information from the datastore and display it on the browser. Here, the user can 
-    Share the image on Facebook with the generated hashtags by clicking "Share on Facebook"
+    Share the image on Facebook with the generated hashtags by clicking "Share on Facebook" and the same image can 
+    be seen on User's Timeline
+
+<img width="800" alt="Image - 2020-12-03T004653 242" src="https://user-images.githubusercontent.com/71798208/100985700-1ea06680-3501-11eb-9869-b6296026c4c5.png">
+
+
+<img width="800" alt="Image - 2020-12-03T004625 241" src="https://user-images.githubusercontent.com/71798208/100985645-1516fe80-3501-11eb-8bb1-ff27ac4f49b9.png">
+
+<img width="800" alt="Image - 2020-12-03T004646 239" src="https://user-images.githubusercontent.com/71798208/100985676-1b0cdf80-3501-11eb-8bf3-ea62f5fb6b13.png">
 
 
 ### 2.3 Upload an Image from Desktop:
