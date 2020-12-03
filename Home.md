@@ -215,6 +215,6 @@ Java Doc: [Click here ](http://csweb01.csueastbay.edu/~sk9653/fb_project/)
 [Github Code repository path:](https://github.com/Kavithad04/Project1002)
 
 ## **6. Youtube:**
-[Youtube demonstration] (https://www.youtube.com/watch?v=czw6c6dd068)
+[Youtube demonstration](https://www.youtube.com/watch?v=czw6c6dd068)
 
 
