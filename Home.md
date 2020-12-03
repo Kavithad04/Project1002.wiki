@@ -58,12 +58,20 @@ HashTag Generator: [Application URL](https://eco-cyclist-293107.uc.r.appspot.com
 
 ### 2.2 Choose an Image from Facebook:
 
+After choosing the image when the user clicks the "Generate" button, the image will be sent to Google cloud vision API to generate Labels along with scores. Whichever labels return a score of more than 75% will be sent to Google Datastore along with ImageID and ImageUrl.
+
 ### 2.3 Upload an Image from Desktop:
 
-Here, Users can choose either from Desktop or from Facebook. In this example, I chose an image "Friends.jpg" from desktop
+Here, Users can choose either from Desktop or from Facebook. In this example, I chose an image " " from desktop
 
 
-After choosing the image when the user clicks the "Generate" button, the image will be sent to Google cloud vision API to generate Labels along with scores. Whichever labels return a score of more than 75% will be sent to Google Datastore along with ImageID and ImageUrl.
+
+Google Cloud vision API process the image and generates labels, and labels which have got more than 75% will be sent to Google Datastore with a prefix #
+
+Retrieve the same information from the datastore and display it on the browser. Here, the user can share the image on Facebook with the generated hashtags
+
+
+
 
 
 ## **3. GAE issues and GAE Datastore:**
