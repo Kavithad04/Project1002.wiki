@@ -27,16 +27,24 @@ In this project, we created an app called **"HashTag Generator"** that generates
 
 ### 1.4 Java Class:-
 
-    1.4.1 CloudVision.Java - This class sends retrieved Facebook images to Cloud vision API and output will be saved on Google Datastore with 
-    few conditions and the same will be retrieved and displayed on the resulting page.
+    1.4.1 CloudVision.Java - This class performs the following task: 
+       1) Invokes Cloud vision API and fetch the labels for the images retrieved from Facebook.
+       2) Store and retrieve image_ID, image_URL, and the labels to/from the Datastore.
 
-    1.4.2 Upload.Java - This class sends images uploaded from desktop to Cloud vision API and output will save on Google Datastore and the 
-    same will be retrieved and displayed on the resulting page.
+    1.4.2 Upload.Java - This class performs the following task:
+        1) Invokes Cloud vision API and fetch the labels for the images uploaded to blobstore from Desktop.
+        2) Store and retrieve image_ID, image_URL, and the labels to/from the Datastore.
 
 ### 1.5 JSP Files:-
 
-    1.5.1 Home.jsp - Retrive an image from Facebook and upload 
-    1.5.2 Labels.jsp - share an image to Facebook account
+    1.5.1 Home.JSP -
+        1) Provides an interface to select images either from Facebook or upload from the local file system.
+        2) If the user selects an image from Facebook, then pass the selected image will be sent to the servlet for processing.
+        3) Upload the file from the local file system to the blobstore and invoke the "Upload" servlet for processing. 
+
+    1.5.2 Labels.JSP - share an image to Facebook account -
+        1) Display the response from the servlet containing the image and the corresponding labels from CloudVision.
+        2) Provide an option to share the image along with the labels converted as hashtags to Facebook.
 
 ##  **2. Demonstration of Application working:**
 
@@ -82,14 +90,23 @@ Query q = new Query("User_Images.")
 ### 3.3 Datastore Dashboard:
 
 
-
 ### 3.4 Entity and the properties
+
+<img width="844" alt="Image (89)" src="https://user-images.githubusercontent.com/71798208/100966910-de31f000-34e2-11eb-95ef-76503176dafc.png">
+
+
+<img width="838" alt="Image (90)" src="https://user-images.githubusercontent.com/71798208/100966911-dffbb380-34e2-11eb-98fa-710674cf5b63.png">
 
 
 
 ### 3.3 Google App Engine:
 
 **Dashboard:** 
+
+<img width="835" alt="Image (88)" src="https://user-images.githubusercontent.com/71798208/100966907-dd00c300-34e2-11eb-9a64-eb4e177aeeed.png">
+
+
+
 
 
 
