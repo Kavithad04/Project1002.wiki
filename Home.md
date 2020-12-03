@@ -15,10 +15,10 @@ HashTag Generator: [Application URL](https://eco-cyclist-293107.uc.r.appspot.com
 
 ## **1. Description:**
 
-### 1.1 Path to Code repository:
+### 1.1 Code repository:
 [Github Code Repository:](https://github.com/Kavithad04/Project1002)
 
-### 1.2 Path to Project Proposal:
+### 1.2 Project Proposal:
 [Project Proposal](https://github.com/rojabalakrishnan/SocialNetworkAppOnFacebook/wiki/Project-1-Proposal)
 
 ### 1.3 GitHub Commit History:
@@ -62,41 +62,43 @@ After choosing the image when the user clicks the "Generate" button, the image w
 
 ### 2.3 Upload an Image from Desktop:
 
-Here, Users can choose either from Desktop or from Facebook. In this example, I chose an image " " from desktop
+    2.3.1 Here, Users can choose either from Desktop or from Facebook. In this example, I chose an image "kids-Hoola-hooping" from desktop
 
 
+<img width="500" alt="Image - 2020-12-02T231326 619" src="https://user-images.githubusercontent.com/71798208/100976213-0ece5580-34f4-11eb-912c-a33aff5cfbb2.png">
 
-Google Cloud vision API process the image and generates labels, and labels which have got more than 75% will be sent to Google Datastore with a prefix #
+    2.3.2 Google Cloud vision API process the image and generates labels, and labels that have got more than 75% will be sent to Google. 
+    Datastore with a prefix '#'
 
 <img width="777" alt="Image - 2020-12-02T221710 209" src="https://user-images.githubusercontent.com/71798208/100972300-6d440580-34ed-11eb-893f-fba98405becd.png">
 
 
 <img width="821" alt="Image - 2020-12-02T221705 107" src="https://user-images.githubusercontent.com/71798208/100972305-6f0dc900-34ed-11eb-887f-dd18a99356f7.png">
 
-Retrieve the same information from the datastore and display it on the browser. Here, the user can share the image on Facebook with the generated hashtags
+    2.3.3 Retrieve the same information from the datastore and display it on the browser. Here, the user can share the image on Facebook with 
+    the generated hashtags by clicking "Share on Facebook" 
+
+<img width="700" alt="Image - 2020-12-02T221715 960" src="https://user-images.githubusercontent.com/71798208/100972296-6c12d880-34ed-11eb-90da-ee5d675b3726.png">
+
+    2.3.4 User can post the image by clicking the "Post on Facebook"
 
 
-<img width="847" alt="Image - 2020-12-02T221715 960" src="https://user-images.githubusercontent.com/71798208/100972296-6c12d880-34ed-11eb-90da-ee5d675b3726.png">
+
+<img width="700" alt="Image - 2020-12-02T231320 303" src="https://user-images.githubusercontent.com/71798208/100976209-0d9d2880-34f4-11eb-9149-0fe5f98a3d4d.png">
 
 
-<img width="500" alt="Image - 2020-12-02T221721 075" src="https://user-images.githubusercontent.com/71798208/100972291-6ae1ab80-34ed-11eb-8dc7-60a57d9162d9.png">
+
+    2.3.5 Posted Image on Timeline
+
 
 
 <img width="709" alt="Image - 2020-12-02T221727 059" src="https://user-images.githubusercontent.com/71798208/100972288-69b07e80-34ed-11eb-8a03-af087d5d37cc.png">
 
 
 
-
-
-
-
-
-
-
-
 ## **3. GAE issues and GAE Datastore:**
 
-In this project, we did not face any issue with the Google App Engine and Google Datastore but we faced issue on the below scnearios 
+In this project, we did not face any issue with the Google App Engine and Google Datastore but we faced an issue on the below scenarios 
 
 ### 3.1 Issues faced in this project:
 
