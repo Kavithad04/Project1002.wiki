@@ -68,7 +68,27 @@ Here, Users can choose either from Desktop or from Facebook. In this example, I 
 
 Google Cloud vision API process the image and generates labels, and labels which have got more than 75% will be sent to Google Datastore with a prefix #
 
+<img width="777" alt="Image - 2020-12-02T221710 209" src="https://user-images.githubusercontent.com/71798208/100972300-6d440580-34ed-11eb-893f-fba98405becd.png">
+
+
+<img width="821" alt="Image - 2020-12-02T221705 107" src="https://user-images.githubusercontent.com/71798208/100972305-6f0dc900-34ed-11eb-887f-dd18a99356f7.png">
+
 Retrieve the same information from the datastore and display it on the browser. Here, the user can share the image on Facebook with the generated hashtags
+
+
+<img width="847" alt="Image - 2020-12-02T221715 960" src="https://user-images.githubusercontent.com/71798208/100972296-6c12d880-34ed-11eb-90da-ee5d675b3726.png">
+
+
+<img width="500" alt="Image - 2020-12-02T221721 075" src="https://user-images.githubusercontent.com/71798208/100972291-6ae1ab80-34ed-11eb-8dc7-60a57d9162d9.png">
+
+
+<img width="709" alt="Image - 2020-12-02T221727 059" src="https://user-images.githubusercontent.com/71798208/100972288-69b07e80-34ed-11eb-8a03-af087d5d37cc.png">
+
+
+
+
+
+
 
 
 
@@ -120,11 +140,12 @@ In this project, we did not face any issue with the Google App Engine and Google
 
 ## **4. JAVA code Documentation:**
 
-
+Java Doc: [Click here ](http://csweb01.csueastbay.edu/~sk9653/fb_project/)
 
 ## **5. Code:**
 
 [Github Code repository path:](https://github.com/Kavithad04/Project1002)
 
 ## **6. Youtube:**
+
 
