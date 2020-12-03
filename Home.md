@@ -12,6 +12,7 @@ HashTag Generator: [Application URL](https://eco-cyclist-293107.uc.r.appspot.com
 4. JAVA code Documentation
 5. Code
 6. Youtube
+7. Analytics Report
 
 ## **1. Description:**
 
@@ -123,7 +124,8 @@ HashTag Generator: [Application URL](https://eco-cyclist-293107.uc.r.appspot.com
 
 <img width="800" alt="Image - 2020-12-03T004646 239" src="https://user-images.githubusercontent.com/71798208/100985676-1b0cdf80-3501-11eb-8bf3-ea62f5fb6b13.png">
 
-   2.2.11 Another example of sending the Facebook images done by another teammate:
+    2.2.11 Another example of sending the Facebook images done by another teammate, starting from choosing an image from the application and 
+    sharing the image on Facebook
 
 <img width="800" alt="Image - 2020-12-03T101855 530" src="https://user-images.githubusercontent.com/71798208/101071068-f5a7c200-3550-11eb-8b35-923184ce8f4d.png">
 <img width="800" alt="Image - 2020-12-03T101932 785" src="https://user-images.githubusercontent.com/71798208/101071159-1243fa00-3551-11eb-9723-64a76e14daaf.png">
@@ -241,5 +243,8 @@ Java Doc: [Click here ](http://csweb01.csueastbay.edu/~sk9653/fb_project/)
 
 ## **6. Youtube:**
 [Youtube demonstration](https://www.youtube.com/watch?v=czw6c6dd068)
+
+**## 7. Analytics Report **
+
 
 
