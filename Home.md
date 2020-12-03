@@ -65,18 +65,33 @@ HashTag Generator: [Application URL](https://eco-cyclist-293107.uc.r.appspot.com
 
 <img width="800" alt="Image - 2020-12-03T002448 983" src="https://user-images.githubusercontent.com/71798208/100983429-290d3100-34fe-11eb-9c02-c1cf28fb5ee3.png">
 
+
+
+
     2.2.2 After log in to Facebook, User can see their name "Continue as 'Your Username'" 
 
 <img width="800" alt="Image - 2020-12-03T002518 488" src="https://user-images.githubusercontent.com/71798208/100983440-2d394e80-34fe-11eb-9a33-0c466e09108c.png">
    
+    
+
     2.2.3 Click on the "Continue as 'Your Username'" button, it will redirect to the next page. In that page, 
     user can see all the images what they are having in their account. Also, the user can choose an image to 
-    generate hashtags by clicking on the image
-   
+    generate hashtags by clicking on the image. Also, user currently has 3 images, another image can be added 
+    to the user's timeline
+
+<img width="800" alt="Image - 2020-12-03T011012 150" src="https://user-images.githubusercontent.com/71798208/100988268-65439000-3504-11eb-98aa-9c368b538885.png">
+
+<img width="800" alt="Image - 2020-12-03T011017 140" src="https://user-images.githubusercontent.com/71798208/100988279-68d71700-3504-11eb-994b-14979b9cb81e.png">
+
+    2.2.4 Newly added photo is showing on the Application
+
+<img width="800" alt="Image - 2020-12-03T011021 363" src="https://user-images.githubusercontent.com/71798208/100988291-6a084400-3504-11eb-93e3-b807aac323e1.png">
+
+    2.2.5 User can select any photo for processing the labels 
 
 <img width="800" alt="Image - 2020-12-03T003520 141" src="https://user-images.githubusercontent.com/71798208/100984410-8fdf1a00-34ff-11eb-9f3a-a54adc252880.png">
 
-    2.2.4 After choosing the image when the user clicks the "Generate" button, the image will be sent to 
+    2.2.6 After choosing the image when the user clicks the "Generate" button, the image will be sent to 
     Google Cloud vision API to generate Labels along with scores. Whichever labels return a score of more than 
     75% will be sent to Google Datastore along with ImageID and ImageUrl.
 
@@ -86,22 +101,22 @@ HashTag Generator: [Application URL](https://eco-cyclist-293107.uc.r.appspot.com
 <img width="800" alt="Image - 2020-12-03T004251 940" src="https://user-images.githubusercontent.com/71798208/100985193-8904d700-3500-11eb-8462-664f3c1e413d.png">
 
 
-    2.2.5 Retrieve the same information from the datastore and display it on the browser. Here, the user can 
+    2.2.7 Retrieve the same information from the datastore and display it on the browser. Here, the user can 
     Share the image on Facebook with the generated hashtags by clicking "Share on Facebook" and the same image can 
     be seen on User's Timeline
 
 <img width="800" alt="Image - 2020-12-03T010109 592" src="https://user-images.githubusercontent.com/71798208/100987192-0b8e9600-3503-11eb-9e9c-2d0824a55e54.png">
 
-    2.2.6 By clicking on "Share on Facebook" user can post this image on their timeline
+    2.2.8 By clicking on "Share on Facebook" user can post this image on their timeline
 
 <img width="800" alt="Image - 2020-12-03T004653 242" src="https://user-images.githubusercontent.com/71798208/100985700-1ea06680-3501-11eb-9869-b6296026c4c5.png">
 
-    2.2.7 User can see the message once the post has been successful 
+    2.2.9 User can see the message once the post has been successful 
 
 
 <img width="800" alt="Image - 2020-12-03T005253 453" src="https://user-images.githubusercontent.com/71798208/100986360-f107ed00-3501-11eb-8dd2-fd55c382b90f.png">
 
-    2.2.8 Image has been posted on the Timeline
+    2.2.10 Image has been posted on the Timeline
 
 <img width="800" alt="Image - 2020-12-03T004625 241" src="https://user-images.githubusercontent.com/71798208/100985645-1516fe80-3501-11eb-8bb1-ff27ac4f49b9.png">
 
