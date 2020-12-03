@@ -77,7 +77,8 @@ HashTag Generator: [Application URL](https://eco-cyclist-293107.uc.r.appspot.com
     2.2.3 Click on the "Continue as 'Your Username'" button, it will redirect to the next page. In that page, 
     user can see all the images what they are having in their account. Also, the user can choose an image to 
     generate hashtags by clicking on the image. Also, user currently has 3 images, another image can be added 
-    to the user's timeline
+    to the user's timeline. The same will be displayed on "Hashtag generator" Application when i click "countinue
+    as 'user name'"
 
 <img width="800" alt="Image - 2020-12-03T011012 150" src="https://user-images.githubusercontent.com/71798208/100988268-65439000-3504-11eb-98aa-9c368b538885.png">
 
