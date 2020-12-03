@@ -3,6 +3,8 @@ Welcome to the Project1002 wiki!
 ## Introduction: 
 In this project, we created an app called **"HashTag Generator"** that generates a Hashtag for the given picture. This can be achieved by either selecting the picture from a local machine or retrieve an image from the Facebook account of the user using "GraphAPI Tool" and the selected picture will send to Google cloud vision API, Based on the object, facial expressions, text detected in the image by API, it will generate labels. Using those labels this app suggests '#' tags for the images. Also, this app provides a feature to share the images along with provided Hashtags on Facebook
 
+HashTag Generator: [Application URL](https://eco-cyclist-293107.uc.r.appspot.com)
+
 ## Table of contents:
 1. Description
 2. Demonstration of Application working
@@ -21,15 +23,17 @@ In this project, we created an app called **"HashTag Generator"** that generates
 
 ### 1.3 GitHub Commit History:
 
-<img width="869" alt="Image (84)" src="https://user-images.githubusercontent.com/71798208/100925471-e49a7a80-3496-11eb-9e72-4d090e07797c.png">
+<img width="822" alt="Image (93)" src="https://user-images.githubusercontent.com/71798208/100970473-daee3280-34e9-11eb-834e-7d30ccd86018.png">
 
-<img width="926" alt="Image (83)" src="https://user-images.githubusercontent.com/71798208/100925476-e6643e00-3496-11eb-9f52-78877b4a4eaa.png">
+
+<img width="863" alt="Image (94)" src="https://user-images.githubusercontent.com/71798208/100970485-de81b980-34e9-11eb-93b6-4b8496e46098.png">
+
 
 ### 1.4 Java Class:-
 
     1.4.1 CloudVision.Java - This class performs the following task: 
-       1) Invokes Cloud vision API and fetch the labels for the images retrieved from Facebook.
-       2) Store and retrieve image_ID, image_URL, and the labels to/from the Datastore.
+        1) Invokes Cloud vision API and fetch the labels for the images retrieved from Facebook.
+        2) Store and retrieve image_ID, image_URL, and the labels to/from the Datastore.
 
     1.4.2 Upload.Java - This class performs the following task:
         1) Invokes Cloud vision API and fetch the labels for the images uploaded to blobstore from Desktop.
@@ -76,16 +80,16 @@ In this project, we did not face any issue with the Google App Engine and Google
 
 ### 3.2 Google DataStore:
 
-    3.2.1 Storing the Data: In this Application we store image_ID, image_URL and resulting labels which has a score above 75% to the 
+    3.2.1 Storing the Data: In this Application, we store image_ID, image_URL, and resulting labels which has a score above 75% to the 
     Entity "User_images" in the datastore 
  
-    3.2.2 Retriving the Data: To retrieve the stored data, we run a query that pulls the specifc row from the "User_images" whose 
-    image_ID equals the one provided in the query and send the response back to the browser.
+    3.2.2 Retrieving the Data: To retrieve the stored data, we run a query that pulls the specific row from the "User_images" whose 
+    image_ID equals the one provided in the query and sends the response back to the browser.
 
 **And the Query we used is**   
 
-Query q = new Query("User_Images.")
-          .setFilter(new Query.FilterPredicate("image_id", Query.FilterOperator.EQUAL, imageId));
+`Query q = new Query("User_Images.")`
+          `.setFilter(new Query.FilterPredicate("image_id", Query.FilterOperator.EQUAL, imageId));`
 
 ### 3.3 Datastore Dashboard:
 
@@ -104,10 +108,6 @@ Query q = new Query("User_Images.")
 **Dashboard:** 
 
 <img width="835" alt="Image (88)" src="https://user-images.githubusercontent.com/71798208/100966907-dd00c300-34e2-11eb-9a64-eb4e177aeeed.png">
-
-
-
-
 
 
 ## **4. JAVA code Documentation:**
