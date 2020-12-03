@@ -73,13 +73,21 @@ HashTag Generator: [Application URL](https://eco-cyclist-293107.uc.r.appspot.com
     user can see all the images what they are having in their account. Also, the user can choose an image to 
     generate hashtags by clicking on the image
    
-<img width="800" alt="Image - 2020-12-03T002506 172" src="https://user-images.githubusercontent.com/71798208/100983457-332f2f80-34fe-11eb-9637-49b88ddf424b.png">
-
 
 <img width="800" alt="Image - 2020-12-03T003520 141" src="https://user-images.githubusercontent.com/71798208/100984410-8fdf1a00-34ff-11eb-9f3a-a54adc252880.png">
 
-   2.2.4 After choosing the image when the user clicks the "Generate" button, the image will be sent to Google cloud vision API to generate Labels along with scores. Whichever labels return a score of more than 75% will be sent to Google Datastore along with ImageID and ImageUrl.
+   2.2.4 After choosing the image when the user clicks the "Generate" button, the image will be sent to 
+   Google Cloud vision API to generate Labels along with scores. Whichever labels return a score of more than 
+   75% will be sent to Google Datastore along with ImageID and ImageUrl.
 
+<img width="800" alt="Image - 2020-12-03T004246 700" src="https://user-images.githubusercontent.com/71798208/100985182-83a78c80-3500-11eb-9de5-c1f90ef7cb9a.png">
+
+
+<img width="800" alt="Image - 2020-12-03T004251 940" src="https://user-images.githubusercontent.com/71798208/100985193-8904d700-3500-11eb-8462-664f3c1e413d.png">
+
+
+    2.2.5 Retrieve the same information from the datastore and display it on the browser. Here, the user can 
+    Share the image on Facebook with the generated hashtags by clicking "Share on Facebook"
 
 
 ### 2.3 Upload an Image from Desktop:
