@@ -79,8 +79,8 @@ After choosing the image when the user clicks the "Generate" button, the image w
 
 <img width="821" alt="Image - 2020-12-02T221705 107" src="https://user-images.githubusercontent.com/71798208/100972305-6f0dc900-34ed-11eb-887f-dd18a99356f7.png">
 
-    2.3.3 Retrieve the same information from the datastore and display it on the browser. Here, the user can share the image on Facebook with 
-    the generated hashtags by clicking "Share on Facebook" 
+    2.3.3 Retrieve the same information from the datastore and display it on the browser. Here, the user can 
+    Share the image on Facebook with the generated hashtags by clicking "Share on Facebook" 
 
 <img width="700" alt="Image - 2020-12-02T221715 960" src="https://user-images.githubusercontent.com/71798208/100972296-6c12d880-34ed-11eb-90da-ee5d675b3726.png">
 
@@ -106,19 +106,19 @@ In this project, we did not face any issue with the Google App Engine and Google
 
 ### 3.1 Issues faced in this project:
 
-    3.1.1 Cannot share multiple hashtags on Facebook along with an image because of a new policy by Facebook, If the user wants an image to 
-    include a hashtag, then the user has to type by themselves.
+    3.1.1 Cannot share multiple hashtags on Facebook along with an image because of a new policy by Facebook, If the 
+    user wants an image to include a hashtag, then the user has to type by themselves.
 
-    3.1.2 Instagram - In the Project proposal it has been mentioned that we also share an image with hashtags on Instagram too but 
-    Instagram APIs are available only for Business accounts not for  Personal Facebook profiles. 
+    3.1.2 Instagram - In the Project proposal it has been mentioned that we also share an image with hashtags 
+    on Instagram too but Instagram APIs are available only for Business accounts not for  Personal Facebook profiles. 
 
 ### 3.2 Google DataStore:
 
-    3.2.1 Storing the Data: In this Application, we store image_ID, image_URL, and resulting labels which has a score above 75% to the 
-    Entity "User_images" in the datastore 
+    3.2.1 **Storing the Data:** In this Application, we store image_ID, image_URL, and resulting labels which 
+    has a score above 75% to the Entity "User_images" in the datastore 
  
-    3.2.2 Retrieving the Data: To retrieve the stored data, we run a query that pulls the specific row from the "User_images" whose 
-    image_ID equals the one provided in the query and sends the response back to the browser.
+    3.2.2 Retrieving the Data: To retrieve the stored data, we run a query that pulls the specific row from 
+    the "User_images" whose image_ID equals the one provided in the query and sends the response back to the browser.
 
 **And the Query we used is**   
 
