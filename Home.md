@@ -92,12 +92,16 @@ HashTag Generator: [Application URL](https://eco-cyclist-293107.uc.r.appspot.com
 
 <img width="800" alt="Image - 2020-12-03T010109 592" src="https://user-images.githubusercontent.com/71798208/100987192-0b8e9600-3503-11eb-9e9c-2d0824a55e54.png">
 
+    2.2.6 By clicking on "Share on Facebook" user can post this image on their timeline
 
 <img width="800" alt="Image - 2020-12-03T004653 242" src="https://user-images.githubusercontent.com/71798208/100985700-1ea06680-3501-11eb-9869-b6296026c4c5.png">
+
+    2.2.7 User can see the message once the post has been successful 
 
 
 <img width="800" alt="Image - 2020-12-03T005253 453" src="https://user-images.githubusercontent.com/71798208/100986360-f107ed00-3501-11eb-8dd2-fd55c382b90f.png">
 
+    2.2.8 Image has been posted on the Timeline
 
 <img width="800" alt="Image - 2020-12-03T004625 241" src="https://user-images.githubusercontent.com/71798208/100985645-1516fe80-3501-11eb-8bb1-ff27ac4f49b9.png">
 
