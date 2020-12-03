@@ -125,7 +125,12 @@ HashTag Generator: [Application URL](https://eco-cyclist-293107.uc.r.appspot.com
 
    2.2.11 Another example of sending the Facebook images done by another teammate:
 
-
+<img width="800" alt="Image - 2020-12-03T101855 530" src="https://user-images.githubusercontent.com/71798208/101071068-f5a7c200-3550-11eb-8b35-923184ce8f4d.png">
+<img width="800" alt="Image - 2020-12-03T101932 785" src="https://user-images.githubusercontent.com/71798208/101071159-1243fa00-3551-11eb-9723-64a76e14daaf.png">
+<img width="800" alt="Image - 2020-12-03T101957 026" src="https://user-images.githubusercontent.com/71798208/101071185-1a039e80-3551-11eb-8770-5ba144e994ee.png">
+<img width="474" alt="Image - 2020-12-03T102013 915" src="https://user-images.githubusercontent.com/71798208/101071224-2687f700-3551-11eb-834b-f3c9e9b32bd2.png">
+<img width="800" alt="Image - 2020-12-03T102027 510" src="https://user-images.githubusercontent.com/71798208/101071247-2e479b80-3551-11eb-9aeb-1e54b2168f25.png">
+<img width="800" alt="Image - 2020-12-03T102027 510" src="https://user-images.githubusercontent.com/71798208/101071695-cc3b6600-3551-11eb-92f9-80e3cf3dca83.png">
 
 
 ### 2.3 Upload an Image from Desktop:
